@@ -1,48 +1,36 @@
-# 🎨 Poster Maker — Easy CV BD | পোস্টার মেকার অনলাইন
+# ব্যানার ও পোস্টার মেকার স্টুডিও — Poster Maker Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+দোকান উদ্বোধন, অনুষ্ঠান, অফার বা social media প্রচারণার জন্য **ব্যানার ও পোস্টার** এখন মোবাইল থেকেই বানানো যায়। Easy CV BD-এর poster maker studio-তে শিরোনাম, বিবরণ ও প্রমোটারের নাম লিখলেই smart text engine লেখা নিজে থেকে সাজিয়ে দেয়; সঙ্গে profile ছবি ও custom background যোগ করে সরাসরি download করা যায়।
 
-**Design posters online** with the Easy CV BD poster maker — events, notices, shop offers and social media in Bangladesh, then download/share.
+👉 **[ব্যানার/পোস্টার তৈরি করুন](https://easycvbd.com/tools/poster-maker.php)**
 
-**Easy CV BD পোস্টার মেকার দিয়ে অনলাইনে পোস্টার ডিজাইন করুন** — বাংলাদেশে অনুষ্ঠান, নোটিশ, দোকানের অফার ও সোশ্যাল মিডিয়ার জন্য, তারপর ডাউনলোড/শেয়ার করুন।
+## স্টুডিওতে যা আছে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **Smart auto-banner text engine** — শিরোনাম English-এ লিখলে ribbon banner আকারে সাজে, বাংলা বিবরণও মানিয়ে যায়
+- **তিনটি text ক্ষেত্র** — ব্যানার শিরোনাম, সাব-টাইটেল/বিবরণ বার্তা ও প্রমোটার বা ‘সৌজন্যে’ নাম
+- **Profile ছবি** — নিজের ছবি যোগ করা যায়, কোণা টেনে 1:1 square frame-এ crop হয়
+- **Custom background upload** — নিজের background ছবি বসানো যায়
+- **Background mixer** — পাঁচটি কোণার রঙ মিলিয়ে gradient তৈরি, রঙ ছড়ানোর দূরত্ব (spread) slider দিয়ে নিয়ন্ত্রণ
+- **Live preview ও download** — ডিজাইন দেখতে দেখতেই ব্যানার download করা যায়
 
-## 🔗 Links / লিংক
+## কী কী বানানো যায়
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/poster-maker.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+শোরুম উদ্বোধন (Grand Opening), দোকানের অফার, অনুষ্ঠানের আমন্ত্রণ, নোটিশ ও social media পোস্ট — বাংলা ও English লেখা একই পোস্টারে সাজানো যায়।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## কীভাবে বানাবেন
 
-| English | বাংলা |
-|---|---|
-| Poster design in browser | ব্রাউজারে পোস্টার ডিজাইন |
-| Events, notices, offers & social media | অনুষ্ঠান, নোটিশ, অফার ও সোশ্যাল মিডিয়া |
-| Download/share-ready poster | ডাউনলোড/শেয়ার-রেডি পোস্টার |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+1. শিরোনাম, বিবরণ ও প্রমোটারের নাম লিখুন।
+2. Profile ছবি ও custom background যোগ করুন, অথবা background mixer-এ রঙ সাজান।
+3. Preview যাচাই করে **ব্যানারটি ডাউনলোড করুন**।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. 🎨 Write poster text and design. / পোস্টারের লেখা ও ডিজাইন করুন।
-3. 📥 Download and share/print. / ডাউনলোড করে শেয়ার/প্রিন্ট করুন।
+**বাংলা পোস্টারের জন্য আলাদা টুল আছে?**
+হ্যাঁ, text layer ও AI cutoutসহ [বাংলা পোস্টার মেকার](https://easycvbd.com/tools/bangla_poster.php) রয়েছে।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**মোবাইলে বানানো যাবে?**
+হ্যাঁ, মোবাইল ও কম্পিউটার দুটোতেই ব্রাউজারে তৈরি করা যায়।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## 🔑 Keywords / কিওয়ার্ড
-
-`poster maker` · `poster design online bangladesh` · `পোস্টার মেকার` · `পোস্টার ডিজাইন` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Bangla poster? | বাংলা পোস্টার হবে কি? | ✅ Yes, also see Bangla Poster Maker. / হ্যাঁ, বাংলা পোস্টার মেকারও দেখুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — poster maker, CV ও design tools: [easycvbd.com](https://easycvbd.com/)*
